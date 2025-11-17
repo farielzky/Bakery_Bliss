@@ -3,7 +3,7 @@
 session_start();
 
 if (!isset($_SESSION['username'])) {
-    header("Location: login.php?status=harus_login");
+    header("Location: login.php?status=gagal");
     exit();
 }
 
@@ -65,5 +65,6 @@ $result = mysqli_query($koneksi, $sql);
 
   <?php footer() ?>
 </body>
+
 
 </html>
